@@ -1,0 +1,124 @@
+{
+  "metadata": {
+    "project": "Vertical Farm Performance Command Centre",
+    "facility": "Bustanica Indoor Vertical Farm - Dubai",
+    "currency": "AED",
+    "operational_year": 2025,
+    "date_range": {
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    }
+  },
+  "kpis": [
+    {
+      "kpi_id": "KPI-01",
+      "name": "Actual vs Planned Output",
+      "domain": "Executive & Yield",
+      "unit": "%",
+      "formula": "(Actual Saleable Output kg / Planned Output kg) * 100",
+      "target": 98.0,
+      "warning_threshold": 93.0,
+      "critical_threshold": 88.0,
+      "owner": "Production Manager"
+    },
+    {
+      "kpi_id": "KPI-02",
+      "name": "Yield Percentage",
+      "domain": "Yield & Production",
+      "unit": "%",
+      "formula": "(Actual Saleable Output kg / Target Potential Yield kg) * 100",
+      "target": 95.0,
+      "warning_threshold": 90.0,
+      "critical_threshold": 85.0,
+      "owner": "Agronomy Lead"
+    },
+    {
+      "kpi_id": "KPI-03",
+      "name": "Cycle Time Variance",
+      "domain": "Yield & Production",
+      "unit": "days",
+      "formula": "Actual Cycle Days - Standard Crop Cycle Days",
+      "target": 0.0,
+      "warning_threshold": 1.5,
+      "critical_threshold": 3.0,
+      "owner": "Grow Operations Lead"
+    },
+    {
+      "kpi_id": "KPI-04",
+      "name": "Total Waste Rate",
+      "domain": "Waste & Quality",
+      "unit": "%",
+      "formula": "((Trim/Spoilage Waste kg + Quality Rejects kg) / Gross Harvested kg) * 100",
+      "target": 5.0,
+      "warning_threshold": 7.5,
+      "critical_threshold": 10.0,
+      "owner": "Quality & Harvest Lead"
+    },
+    {
+      "kpi_id": "KPI-05",
+      "name": "Quality Reject Rate",
+      "domain": "Waste & Quality",
+      "unit": "%",
+      "formula": "(Rejected Quantity kg / Gross Harvested kg) * 100",
+      "target": 2.5,
+      "warning_threshold": 4.0,
+      "critical_threshold": 6.0,
+      "owner": "Quality Assurance Lead"
+    },
+    {
+      "kpi_id": "KPI-06",
+      "name": "Labour Productivity",
+      "domain": "Labour Productivity",
+      "unit": "kg / hr",
+      "formula": "Processed Output kg / Total Labour Hours (Regular + Overtime)",
+      "target": 18.5,
+      "warning_threshold": 16.0,
+      "critical_threshold": 14.0,
+      "owner": "Shift & Operations Lead"
+    },
+    {
+      "kpi_id": "KPI-07",
+      "name": "Overtime Share",
+      "domain": "Labour Productivity",
+      "unit": "%",
+      "formula": "(Overtime Hours / Total Labour Hours) * 100",
+      "target": 8.0,
+      "warning_threshold": 14.0,
+      "critical_threshold": 20.0,
+      "owner": "Operations & HR Planning"
+    },
+    {
+      "kpi_id": "KPI-08",
+      "name": "Cost of Production per kg",
+      "domain": "Cost of Production",
+      "unit": "AED / kg",
+      "formula": "Total Batch/Period Cost AED / Actual Saleable Output kg",
+      "target": 14.5,
+      "warning_threshold": 16.0,
+      "critical_threshold": 18.0,
+      "owner": "Finance & Ops Controller"
+    },
+    {
+      "kpi_id": "KPI-09",
+      "name": "Energy Intensity",
+      "domain": "Cost & Environment",
+      "unit": "kWh / kg",
+      "formula": "Total Electricity Consumed kWh / Actual Saleable Output kg",
+      "target": 11.0,
+      "warning_threshold": 13.0,
+      "critical_threshold": 15.0,
+      "owner": "Facilities & MEP Engineering"
+    },
+    {
+      "kpi_id": "KPI-10",
+      "name": "Unplanned Downtime",
+      "domain": "Root Cause & Reliability",
+      "unit": "hours",
+      "formula": "Sum of Unplanned Equipment & Utility Outage Hours",
+      "target": 4.0,
+      "warning_threshold": 10.0,
+      "critical_threshold": 18.0,
+      "owner": "Maintenance & Reliability Lead"
+    }
+  ]
+}

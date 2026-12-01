@@ -1,0 +1,11 @@
+downtime_id,batch_id,room_id,event_date,downtime_type,equipment,reason,owner,downtime_hours
+DT-0001,BCH-2025-0003,RM-A1,2025-03-08,Planned,Scheduled,Scheduled Sanitation & Line Reset,Grow Operations Lead,1.0
+DT-0002,BCH-2025-0005,RM-A1,2025-05-06,Unplanned,Nutrient,Nutrient Pump Calibration,Agronomy Lead,1.4
+DT-0003,BCH-2025-0008,RM-A1,2025-07-24,Unplanned,HVAC,HVAC Chiller Fluctuation,Facilities & MEP Engineering,4.8
+DT-0004,BCH-2025-0015,RM-A2,2025-03-14,Unplanned,LED,LED Rack Driver Fault,Maintenance & Reliability Lead,3.4
+DT-0005,BCH-2025-0021,RM-A2,2025-09-09,Unplanned,LED,LED Rack Driver Fault,Maintenance & Reliability Lead,3.6
+DT-0006,BCH-2025-0025,RM-B1,2025-01-16,Unplanned,HVAC,HVAC Chiller Fluctuation,Facilities & MEP Engineering,1.8
+DT-0007,BCH-2025-0042,RM-B2,2025-06-08,Planned,Scheduled,Scheduled Sanitation & Line Reset,Grow Operations Lead,2.8
+DT-0008,BCH-2025-0043,RM-B2,2025-07-09,Unplanned,HVAC,HVAC Chiller Fluctuation,Facilities & MEP Engineering,4.7
+DT-0009,BCH-2025-0051,RM-C1,2025-03-16,Unplanned,HVAC,HVAC Chiller Fluctuation,Facilities & MEP Engineering,4.8
+DT-0010,BCH-2025-0053,RM-C1,2025-05-17,Unplanned,Nutrient,Nutrient Pump Calibration,Agronomy Lead,2.1

@@ -1,0 +1,12 @@
+{
+  "reconciled_at_utc": "2026-11-28T06:11:02Z",
+  "tables_reconciled": 12,
+  "total_audit_interventions": 10,
+  "total_records_adjusted": 102,
+  "mass_balance": {
+    "total_batches_checked": 60,
+    "batches_within_0_05kg_tolerance": 60,
+    "max_abs_diff_kg": 0.0,
+    "reconciled_status": "PASSED"
+  }
+}

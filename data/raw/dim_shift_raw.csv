@@ -1,0 +1,4 @@
+shift_id,shift,start_time,end_time,base_productivity_factor
+SHF-M,Morning,06:00,14:00,1.04
+SHF-A,Afternoon,14:00,22:00,1.0
+SHF-N,Night,22:00,06:00,0.85

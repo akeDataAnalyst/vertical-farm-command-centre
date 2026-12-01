@@ -1,0 +1,6 @@
+crop_id,crop,variety,category,standard_cycle_days,target_yield_kg_per_m2,standard_cost_per_kg_aed,selling_price_per_kg_aed
+CRP-01,Baby Spinach,Space Hybrid,Leafy Greens,24,6.8,13.8,26.0
+CRP-02,Romaine Lettuce,Breen,Leafy Greens,28,8.2,12.4,22.5
+CRP-03,Arugula (Rocket),Astro,Specialty Greens,21,5.4,15.2,29.0
+CRP-04,Curly Kale,Redbor,Hardy Greens,32,7.5,13.0,24.0
+CRP-05,Genovese Basil,Eleonora,Culinary Herbs,26,4.9,16.5,34.0

@@ -1,0 +1,11 @@
+table_name,check_type,column_name,records_affected,detail
+fact_cost,exact_deduplication,ALL,12,Removed 12 exact duplicate rows out of 72.
+fact_environment,missing_value_imputation,temperature_c,6,Imputed 6 missing numeric values in 'temperature_c' using room/overall median.
+fact_environment,missing_value_imputation,kwh_consumed,6,Imputed 6 missing numeric values in 'kwh_consumed' using room/overall median.
+fact_labour,date_standardization,work_date,25,Standardized 25 non-ISO date strings in 'work_date' to YYYY-MM-DD.
+fact_labour,missing_value_imputation,absenteeism_rate_pct,10,Imputed 10 missing numeric values in 'absenteeism_rate_pct' using room/overall median.
+fact_production,exact_deduplication,ALL,2,Removed 2 exact duplicate rows out of 68.
+fact_production,primary_key_deduplication,batch_id,6,Removed 6 duplicate primary key rows on 'batch_id'.
+fact_production,date_standardization,harvest_date,13,Standardized 13 non-ISO date strings in 'harvest_date' to YYYY-MM-DD.
+fact_production,unit_standardization,actual_output_kg,8,Converted 8 rows from grams ('g') to kilograms ('kg') and normalized 'output_unit' to 'kg'.
+fact_waste,unit_standardization,waste_qty_kg,14,Converted 14 rows from grams ('g') to kilograms ('kg') and normalized 'unit' to 'kg'.

@@ -1,0 +1,6 @@
+room_id,room,zone,area_m2,technology_type
+RM-A1,Grow Room A1,Zone A,420.0,Aeroponic Vertical
+RM-A2,Grow Room A2,Zone A,420.0,Aeroponic Vertical
+RM-B1,Grow Room B1,Zone B,380.0,NFT Hydroponic
+RM-B2,Grow Room B2,Zone B,380.0,NFT Hydroponic
+RM-C1,Grow Room C1,Zone C,260.0,High-Density LED

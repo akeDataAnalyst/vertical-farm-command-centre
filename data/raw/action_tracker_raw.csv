@@ -1,0 +1,4 @@
+action_id,title,area,owner,due_date,status,expected_kg_recovered_monthly,expected_cost_saving_aed_monthly,priority_score
+ACT-01,Audit Room B2 Chiller & HVAC Insulation Ahead of Summer Peak,Grow Room B2 / Environment,Facilities & MEP Engineering,2025-05-15,In Progress,420.0,11500.0,94
+ACT-02,Rebalance Night Shift Packing Crew & Reduce Unplanned Overtime,Night Shift / Labour,Shift & Operations Lead,2025-06-01,Open,260.0,8400.0,88
+ACT-03,Standardize Harvest Trim Cut-Height & Cold-Chain Tote Handling,Harvest & Quality,Quality & Harvest Lead,2025-06-20,Open,310.0,7900.0,85

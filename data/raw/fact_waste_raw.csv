@@ -1,0 +1,61 @@
+waste_id,batch_id,harvest_date,room_id,crop_id,waste_type,reason,waste_qty_kg,waste_cost_aed,unit
+WST-0001,BCH-2025-0001,2025-01-27,RM-A1,CRP-01,Hydration Stress,Wilting / Tip Burn,14930.0,206.03,g
+WST-0002,BCH-2025-0002,2025-02-20,RM-A1,CRP-03,Post-Harvest Holding,Cold-Room Shelf-Life Loss,25.77,391.7,kg
+WST-0003,BCH-2025-0003,2025-03-21,RM-A1,CRP-05,Hydration Stress,Wilting / Tip Burn,14.09,232.48,kg
+WST-0004,BCH-2025-0004,2025-04-24,RM-A1,CRP-04,Harvest Trim,Over-mature / Stem Length,30.71,399.23,kg
+WST-0005,BCH-2025-0005,2025-05-17,RM-A1,CRP-03,Handling Damage,Crate Crush / Bruising,22.22,337.74,kg
+WST-0006,BCH-2025-0006,2025-06-12,RM-A1,CRP-03,Hydration Stress,Wilting / Tip Burn,18580.0,282.42,g
+WST-0007,BCH-2025-0007,2025-07-12,RM-A1,CRP-02,Harvest Trim,Over-mature / Stem Length,33.17,411.31,kg
+WST-0008,BCH-2025-0008,2025-08-04,RM-A1,CRP-03,Harvest Trim,Over-mature / Stem Length,32150.0,488.68,g
+WST-0009,BCH-2025-0009,2025-09-07,RM-A1,CRP-04,Handling Damage,Crate Crush / Bruising,8.06,104.78,kg
+WST-0010,BCH-2025-0010,2025-10-11,RM-A1,CRP-04,Hydration Stress,Wilting / Tip Burn,40.84,530.92,kg
+WST-0011,BCH-2025-0011,2025-11-05,RM-A1,CRP-03,Post-Harvest Holding,Cold-Room Shelf-Life Loss,10.43,158.54,kg
+WST-0012,BCH-2025-0012,2025-12-11,RM-A1,CRP-04,Post-Harvest Holding,Cold-Room Shelf-Life Loss,43.41,564.33,kg
+WST-0013,BCH-2025-0013,2025-02-03,RM-A2,CRP-04,Hydration Stress,Wilting / Tip Burn,21.6,280.8,kg
+WST-0014,BCH-2025-0014,2025-02-26,RM-A2,CRP-03,Harvest Trim,Over-mature / Stem Length,24.33,369.82,kg
+WST-0015,BCH-2025-0015,2025-03-29,RM-A2,CRP-02,Hydration Stress,Wilting / Tip Burn,25530.0,316.57,g
+WST-0016,BCH-2025-0016,2025-04-27,RM-A2,CRP-05,Harvest Trim,Over-mature / Stem Length,18.08,298.32,kg
+WST-0017,BCH-2025-0017,2025-06-01,RM-A2,CRP-04,Post-Harvest Holding,Cold-Room Shelf-Life Loss,58.24,757.12,kg
+WST-0018,BCH-2025-0018,2025-06-29,RM-A2,CRP-05,Hydration Stress,Wilting / Tip Burn,24.69,407.39,kg
+WST-0019,BCH-2025-0019,2025-07-23,RM-A2,CRP-03,Hydration Stress,Wilting / Tip Burn,29.64,450.53,kg
+WST-0020,BCH-2025-0020,2025-08-25,RM-A2,CRP-04,Hydration Stress,Wilting / Tip Burn,34530.0,448.89,g
+WST-0021,BCH-2025-0021,2025-09-21,RM-A2,CRP-01,Handling Damage,Crate Crush / Bruising,37.02,510.88,kg
+WST-0022,BCH-2025-0022,2025-10-19,RM-A2,CRP-05,Post-Harvest Holding,Cold-Room Shelf-Life Loss,24.79,409.03,kg
+WST-0023,BCH-2025-0023,2025-11-21,RM-A2,CRP-04,Handling Damage,Crate Crush / Bruising,38.8,504.4,kg
+WST-0024,BCH-2025-0024,2025-12-22,RM-A2,CRP-02,Harvest Trim,Over-mature / Stem Length,9.94,123.26,kg
+WST-0025,BCH-2025-0025,2025-01-30,RM-B1,CRP-05,Harvest Trim,Over-mature / Stem Length,11.94,197.01,kg
+WST-0026,BCH-2025-0026,2025-02-23,RM-B1,CRP-03,Hydration Stress,Wilting / Tip Burn,16.77,254.9,kg
+WST-0027,BCH-2025-0027,2025-03-23,RM-B1,CRP-02,Post-Harvest Holding,Cold-Room Shelf-Life Loss,26.52,328.85,kg
+WST-0028,BCH-2025-0028,2025-04-15,RM-B1,CRP-03,Harvest Trim,Over-mature / Stem Length,15.55,236.36,kg
+WST-0029,BCH-2025-0029,2025-05-11,RM-B1,CRP-01,Hydration Stress,Wilting / Tip Burn,31220.0,430.84,g
+WST-0030,BCH-2025-0030,2025-06-04,RM-B1,CRP-03,Post-Harvest Holding,Cold-Room Shelf-Life Loss,31.17,473.78,kg
+WST-0031,BCH-2025-0031,2025-07-06,RM-B1,CRP-04,Handling Damage,Crate Crush / Bruising,56060.0,728.78,g
+WST-0032,BCH-2025-0032,2025-08-04,RM-B1,CRP-01,Post-Harvest Holding,Cold-Room Shelf-Life Loss,30010.0,414.14,g
+WST-0033,BCH-2025-0033,2025-09-07,RM-B1,CRP-04,Handling Damage,Crate Crush / Bruising,20.98,272.74,kg
+WST-0034,BCH-2025-0034,2025-10-06,RM-B1,CRP-05,Post-Harvest Holding,Cold-Room Shelf-Life Loss,14.73,243.05,kg
+WST-0035,BCH-2025-0035,2025-11-12,RM-B1,CRP-04,Harvest Trim,Over-mature / Stem Length,32.03,416.39,kg
+WST-0036,BCH-2025-0036,2025-12-10,RM-B1,CRP-05,Hydration Stress,Wilting / Tip Burn,25890.0,427.19,g
+WST-0037,BCH-2025-0037,2025-02-02,RM-B2,CRP-04,Harvest Trim,Over-mature / Stem Length,38.54,501.02,kg
+WST-0038,BCH-2025-0038,2025-03-05,RM-B2,CRP-02,Post-Harvest Holding,Cold-Room Shelf-Life Loss,43.35,537.54,kg
+WST-0039,BCH-2025-0039,2025-03-31,RM-B2,CRP-01,Handling Damage,Crate Crush / Bruising,15.62,215.56,kg
+WST-0040,BCH-2025-0040,2025-04-25,RM-B2,CRP-01,Harvest Trim,Over-mature / Stem Length,28820.0,397.72,g
+WST-0041,BCH-2025-0041,2025-05-25,RM-B2,CRP-02,Handling Damage,Crate Crush / Bruising,20.07,248.87,kg
+WST-0042,BCH-2025-0042,2025-06-21,RM-B2,CRP-05,Post-Harvest Holding,Cold-Room Shelf-Life Loss,21.09,347.99,kg
+WST-0043,BCH-2025-0043,2025-07-25,RM-B2,CRP-02,Hydration Stress,Wilting / Tip Burn,48.71,604.0,kg
+WST-0044,BCH-2025-0044,2025-08-31,RM-B2,CRP-04,Hydration Stress,Wilting / Tip Burn,38.85,505.05,kg
+WST-0045,BCH-2025-0045,2025-09-30,RM-B2,CRP-01,Hydration Stress,Wilting / Tip Burn,74.39,1026.58,kg
+WST-0046,BCH-2025-0046,2025-11-01,RM-B2,CRP-04,Post-Harvest Holding,Cold-Room Shelf-Life Loss,17.17,223.21,kg
+WST-0047,BCH-2025-0047,2025-11-23,RM-B2,CRP-03,Handling Damage,Crate Crush / Bruising,27.87,423.62,kg
+WST-0048,BCH-2025-0048,2025-12-29,RM-B2,CRP-04,Hydration Stress,Wilting / Tip Burn,36.19,470.47,kg
+WST-0049,BCH-2025-0049,2025-01-30,RM-C1,CRP-05,Handling Damage,Crate Crush / Bruising,20.01,330.17,kg
+WST-0050,BCH-2025-0050,2025-02-28,RM-C1,CRP-02,Harvest Trim,Over-mature / Stem Length,35740.0,443.18,g
+WST-0051,BCH-2025-0051,2025-04-01,RM-C1,CRP-04,Handling Damage,Crate Crush / Bruising,11.34,147.42,kg
+WST-0052,BCH-2025-0052,2025-05-05,RM-C1,CRP-04,Harvest Trim,Over-mature / Stem Length,27.25,354.25,kg
+WST-0053,BCH-2025-0053,2025-05-27,RM-C1,CRP-03,Handling Damage,Crate Crush / Bruising,22.64,344.13,kg
+WST-0054,BCH-2025-0054,2025-06-21,RM-C1,CRP-01,Handling Damage,Crate Crush / Bruising,31590.0,435.94,g
+WST-0055,BCH-2025-0055,2025-07-18,RM-C1,CRP-05,Handling Damage,Crate Crush / Bruising,18.79,310.03,kg
+WST-0056,BCH-2025-0056,2025-08-12,RM-C1,CRP-03,Post-Harvest Holding,Cold-Room Shelf-Life Loss,19140.0,290.93,g
+WST-0057,BCH-2025-0057,2025-09-12,RM-C1,CRP-02,Handling Damage,Crate Crush / Bruising,26.38,327.11,kg
+WST-0058,BCH-2025-0058,2025-10-10,RM-C1,CRP-05,Harvest Trim,Over-mature / Stem Length,20130.0,332.14,g
+WST-0059,BCH-2025-0059,2025-11-07,RM-C1,CRP-01,Handling Damage,Crate Crush / Bruising,22.88,315.74,kg
+WST-0060,BCH-2025-0060,2025-12-08,RM-C1,CRP-05,Hydration Stress,Wilting / Tip Burn,19.14,315.81,kg
